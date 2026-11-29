@@ -1,0 +1,2 @@
+# mdzosocial
+SNSを作るためのリポジトリ
