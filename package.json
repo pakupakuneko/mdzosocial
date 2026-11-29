@@ -1,0 +1,15 @@
+{
+  "name": "mdzosocial",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple SNS with accounts, posts, replies, and likes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
